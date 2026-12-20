@@ -21,5 +21,7 @@ Uygulama `localhost\SQLEXPRESS` sunucusuna Windows kimlik doğrulamasıyla bağl
 
 Deneme girişi: kullanıcı adı `demo`, şifre `1234`.
 
-## Geliştirici
-Nisa Nur Asma
+## Geliştiriciler
+- Şevval Eda Yeşilova
+- Nisa Nur Asma
+- Ceren İssi
